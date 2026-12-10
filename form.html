@@ -1,21 +1,51 @@
-<h2>Contact Us</h2>
-<form>
-  <label for="name">Your Name:</label>
-  <input type="text" id="name" name="name" required>
-  <br><br>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - GreenThumb Gardening</title>
+</head>
+<body style="margin: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f4f7f4; color: #2c3e2c; line-height: 1.6;">
 
-  <label for="email">Email:</label>
-  <input type="email" id="email" name="email" required>
-  <br><br>
+    <!-- Header -->
+    <header style="background-color: #2e5a2e; color: #ffffff; padding: 20px; text-align: center;">
+        <h1 style="margin: 0; font-size: 2.2em;">🌿 GreenThumb Gardening</h1>
+        <p style="margin: 5px 0 15px; font-size: 1.1em; color: #d4e8d4;">We would love to hear from you</p>
+        <nav>
+            <a href="index.html" style="color: #ffffff; text-decoration: none; font-weight: bold;">← Back to Home</a>
+        </nav>
+    </header>
 
-  <label for="flower">Favourite Flower:</label>
-  <select id="flower" name="flower">
-    <option>Rose</option>
-    <option>Jasmine</option>
-    <option>Sunflower</option>
-  </select>
-  <br><br>
+    <!-- Contact Form Section -->
+    <main style="max-width: 600px; margin: 40px auto; padding: 0 20px;">
+        <section style="background-color: #ffffff; padding: 30px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.08);">
+            <h2 style="color: #2e5a2e; border-bottom: 2px solid #e2eee2; padding-bottom: 10px; margin-top: 0;">Contact Us</h2>
+            
+            <form action="#" method="post">
+                <label for="name" style="display: block; font-weight: bold; color: #1e3f1e; margin-bottom: 5px;">Your Name:</label>
+                <input type="text" id="name" name="name" required style="width: 100%; padding: 10px; border: 1px solid #c5dec5; border-radius: 5px; box-sizing: border-box;">
+                <br><br>
 
-  <label for="message">Message:</label>
-  <textarea id="message" name="message" rows="4" cols="30"></textarea>
-  <br><br>
+                <label for="email" style="display: block; font-weight: bold; color: #1e3f1e; margin-bottom: 5px;">Email:</label>
+                <input type="email" id="email" name="email" required style="width: 100%; padding: 10px; border: 1px solid #c5dec5; border-radius: 5px; box-sizing: border-box;">
+                <br><br>
+
+                <label for="flower" style="display: block; font-weight: bold; color: #1e3f1e; margin-bottom: 5px;">Favourite Flower:</label>
+                <select id="flower" name="flower" style="width: 100%; padding: 10px; border: 1px solid #c5dec5; border-radius: 5px; background-color: #ffffff; box-sizing: border-box;">
+                    <option value="Rose">Rose</option>
+                    <option value="Jasmine">Jasmine</option>
+                    <option value="Sunflower">Sunflower</option>
+                </select>
+                <br><br>
+
+                <label for="message" style="display: block; font-weight: bold; color: #1e3f1e; margin-bottom: 5px;">Message:</label>
+                <textarea id="message" name="message" rows="4" cols="30" style="width: 100%; padding: 10px; border: 1px solid #c5dec5; border-radius: 5px; font-family: inherit; box-sizing: border-box;"></textarea>
+                <br><br>
+
+                <button type="submit" style="background-color: #3b7a3b; color: #ffffff; padding: 12px 24px; border: none; border-radius: 5px; font-size: 1em; font-weight: bold; cursor: pointer;">Send Message</button>
+            </form>
+        </section>
+    </main>
+
+</body>
+</html>
